@@ -3,7 +3,7 @@ package algoapi.lib;
 import java.util.ArrayList;
 import java.util.List;
 
-public class MyList {
+public class MyList implements ListADT {
     private Node head;
 
     public Node getHead() { return head; }

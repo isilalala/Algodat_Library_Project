@@ -13,7 +13,7 @@ class ListNode {
     }
 }
 
-public class Stack {
+public class Stack implements StackADT {
     private ListNode top;
 
     public Stack() {

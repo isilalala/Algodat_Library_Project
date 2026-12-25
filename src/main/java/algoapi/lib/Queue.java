@@ -3,7 +3,7 @@ package algoapi.lib;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Queue {
+public class Queue implements QueueADT {
     private ListNode front;
     private ListNode end;
 
