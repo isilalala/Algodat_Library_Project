@@ -1,4 +1,6 @@
-# Algodat_Library_Project# ALGODAT API Library (`algoapi`)
+# Algodat_Library_Project #
+
+ALGODAT API Library 
 
 Library Java yang berisi kumpulan implementasi struktur data dan algoritma inti untuk kebutuhan **Final Project Mata Kuliah Algoritma dan Struktur Data**, lengkap dengan wrapper API (`LibraryApiService`) dan program demo (`Main`).
 
